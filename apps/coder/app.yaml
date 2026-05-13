@@ -1,0 +1,9 @@
+name: "Coder"
+description: "Self-hosted cloud development platform with native coding agents. Delegate coding work through chat or API while routing model access through providers like OpenRouter."
+url: "https://coder.com"
+docs: "https://coder.com/docs/ai-coder/agents/models"
+tags:
+  - coding
+  - productivity
+open_source: "https://github.com/coder/coder"
+date_added: "2026-05-13"

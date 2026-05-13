@@ -1,9 +1,0 @@
-name: "Coder Agents"
-description: "Native coding agents built into Coder's self-hosted development platform. Delegate coding work through chat or API while routing model access through configured providers like OpenRouter."
-url: "https://coder.com/solutions/agents"
-docs: "https://coder.com/docs/ai-coder/agents/models"
-tags:
-  - coding
-  - productivity
-open_source: "https://github.com/coder/coder"
-date_added: "2026-05-13"
